@@ -48,6 +48,6 @@ The lock-screen preview clock uses the phone's own font on purpose, because the 
 
 ## Web prototype (Vercel)
 
-`web/index.html` is a clickable prototype of the V3 screens, built from the design canvas. You can tap through onboarding, My Day, Quick add, Assistant, Plan and the reminder screens, tick off tasks, switch chips and toggle check-ins. On a desktop, a list beside the phone lets you jump to any screen.
+`web/` is a working web version of the app in plain HTML, CSS and JavaScript, with no build step. Every screen works: onboarding, My Day, Quick add (it reads things like "Transfer 20k to Chidi tomorrow before 5pm"), the Assistant (it splits a message into tasks and asks about missing times), Plan my day, History, and the reminder, snooze and follow-up flow. What you add is kept in the browser's local storage, and "Reset the demo" clears it. Fonts and icons are bundled in `web/fonts/`, so nothing loads from other sites. On a computer the app sits in a phone frame with a "Jump to" menu; on a phone it runs full screen.
 
 `vercel.json` tells Vercel to serve the `web/` folder as a static site, with no build step. To deploy: on vercel.com choose **Add New → Project**, import this GitHub repo and click **Deploy**. Each push to `main` redeploys it.

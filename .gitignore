@@ -9,3 +9,6 @@
 .externalNativeBuild/
 .cxx/
 /tools/icons/node_modules/
+
+# Local tool settings
+/.claude/
