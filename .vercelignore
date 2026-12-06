@@ -1,0 +1,7 @@
+app/
+gradle/
+tools/
+research/
+*.gradle.kts
+gradle.properties
+.claude/
