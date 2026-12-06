@@ -45,3 +45,9 @@ The app bundles two open-licence (SIL OFL) fonts from Google Fonts in `app/src/m
 - **Plus Jakarta Sans** (Regular, Medium, SemiBold, Bold): everything else.
 
 The lock-screen preview clock uses the phone's own font on purpose, because the phone draws that clock, not Oya.
+
+## Web prototype (Vercel)
+
+`web/index.html` is a clickable prototype of the V3 screens, built from the design canvas. You can tap through onboarding, My Day, Quick add, Assistant, Plan and the reminder screens, tick off tasks, switch chips and toggle check-ins. On a desktop, a list beside the phone lets you jump to any screen.
+
+`vercel.json` tells Vercel to serve the `web/` folder as a static site, with no build step. To deploy: on vercel.com choose **Add New → Project**, import this GitHub repo and click **Deploy**. Each push to `main` redeploys it.
